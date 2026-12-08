@@ -1,0 +1,29 @@
+name: Testes do RevisaTexto
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  algoritmo:
+    name: Node 22 / ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Conferir a sintaxe
+        run: |
+          node --check src/alignment.js
+          node --check src/app.js
+      - name: Executar testes do algoritmo
+        run: npm test
