@@ -76,6 +76,12 @@ Editar o texto ou as configurações invalida o resultado anterior. Após uma al
 
 ## 🖥️ Interface
 
+### Visão geral da aplicação
+
+[![RevisaTexto com os campos de entrada, resultados e matriz de programação dinâmica](docs/tela-desktop.png)](docs/tela-desktop.png)
+
+A tela reúne as versões original e revisada, configurações, métricas, alterações e a matriz. Clique na imagem para abri-la em tamanho completo.
+
 ### Comparação lado a lado
 
 [![Resultado do exemplo o gato preto versus o gato branco](docs/comparacao.png)](docs/comparacao.png)
